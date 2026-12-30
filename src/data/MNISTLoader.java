@@ -45,10 +45,14 @@ public class MNISTLoader {
             testing_DS.add(row);
         }
 
+        int j = 0;
         for(ArrayList<Integer> l : training_DS){
             for(int i : l){
                 System.out.println(i);
             }
+            if(j>2) break;
+
+                j++;
         }
     }
 
