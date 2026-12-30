@@ -3,7 +3,7 @@ package activations;
 public class ReLU {
     private double ReLU_output;
 
-    ReLU(double input){
+    public ReLU(double input){
         if(input < 0 ){
             input = 0;
         }

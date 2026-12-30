@@ -1,18 +1,23 @@
 package network;
 
+import java.util.ArrayList;
+
 public class Neuron {
 
-    private double input;
-    private double weight;
+
+    private ArrayList<Double> weight;
     private double bias;
 
-    Neuron(double input, double weight , double bias){
-        this.input = input;
+    Neuron(ArrayList<Double> weight , double bias){
         this.weight = weight;
         this.bias = bias;
     }
 
-    public double getNeuronOutput() {
-        return (this.input * this.weight + this.bias);
+    public double getNeuronOutput(ArrayList<Double> inputs) {
+        double sum = bias;
+        for(int i = 1 ; i < weight.size() ; i++){
+            sum += inputs.get(i) * weight.get(i);
+        }
+        return sum;
     }
 }

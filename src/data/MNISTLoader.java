@@ -11,7 +11,7 @@ public class MNISTLoader {
     private ArrayList<ArrayList<Integer>> testing_DS = new ArrayList<>();
 
 
-    MNISTLoader() throws IOException{
+    protected MNISTLoader() throws IOException{
         BufferedReader br_training_DS = null;
         BufferedReader br_testing_DS = null;
         try {
@@ -54,6 +54,10 @@ public class MNISTLoader {
 
                 j++;
         }
+    }
+
+    public ArrayList<ArrayList<Integer>> getTraining_DS() {
+        return training_DS;
     }
 
     public static void main(String[] args) throws IOException {
