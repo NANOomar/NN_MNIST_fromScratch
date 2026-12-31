@@ -32,12 +32,13 @@ public class Layer{
         ArrayList<Double> output = new ArrayList<>();
 
         for (int i = 0; i < weights.size(); i++) {
-            Neuron neuron = new Neuron(weights.get(i), biases.get(i));
-            double sum = neuron.getNeuronOutput(input);
+            double sum = new Neuron(weights.get(i), biases.get(i)).getNeuronOutput(input);
             output.add(new ReLU(sum).getReLU_output());
         }
         return output;
     }
+
+
 
     public ArrayList<ArrayList<Double>> getWeights() {
         return weights;
