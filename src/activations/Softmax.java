@@ -6,7 +6,7 @@ public class Softmax {
 
     private ArrayList<Double> Softmax_output_arr;
 
-    Softmax(ArrayList<Double> inputs) throws IllegalArgumentException{
+    public Softmax(ArrayList<Double> inputs) throws IllegalArgumentException{
         double sum = 0;
         ArrayList row = new ArrayList<>();;
         for(double in : inputs){ //need to be calculated one time !!
